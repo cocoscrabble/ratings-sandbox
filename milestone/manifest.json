@@ -586,6 +586,12 @@
    "results_sha256": "a7aaf2c99c20b5600906a6b182e2977222c6df89bb5fc09d84a99d90ba0be4d9",
    "date": "2026-10-21",
    "reason": "Add the 7 byes (50-0) Baxter recorded but its old export omitted. Checked against the production Baxter database (export 559c4f96, 2026-10-21): every played game already matched."
+  },
+  {
+   "filename": "providence-nov2026",
+   "results_sha256": "a66fb2203a027ca28ce4d190b1b68c163a6123a340024a40d96ed524faece849",
+   "date": "2026-11-29",
+   "reason": "Rehearsal: round 1 score corrected (+10)."
   }
  ],
  "late_additions": []
